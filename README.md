@@ -79,6 +79,40 @@ StyleFit-AI/
 ```
 
 ---
+# proof of work
+
+<h1 align="center">StyleFit AI 👕</h1>
+
+<p align="center">
+  A virtual try-on project that uses AI to preview how a garment looks on a person.
+</p>
+
+<h2 align="center">📸 Screenshots</h2>
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="A1.png" alt="Screen 1" width="400"><br><b>Screen 1</b></td>
+    <td align="center"><img src="A2.png" alt="Screen 2" width="400"><br><b>Screen 2</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="A3.png" alt="Screen 3" width="400"><br><b>Screen 3</b></td>
+    <td align="center"><img src="A4.png" alt="Screen 4" width="400"><br><b>Screen 4</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="A5.png" alt="Screen 5" width="400"><br><b>Screen 5</b></td>
+    <td align="center"><img src="A6.png" alt="Screen 6" width="400"><br><b>Screen 6</b></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"><img src="Screenshot%20(1405).png" alt="Screen 7" width="400"><br><b>Screen 7</b></td>
+  </tr>
+</table>
+
+<h2 align="center">👩‍💻 Author</h2>
+
+<p align="center">
+  <b>Sarayu</b><br>
+  <a href="https://github.com/sarayu-16">@sarayu-16</a>
+</p>
 
 ## Local Setup
 
